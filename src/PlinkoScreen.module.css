@@ -1,0 +1,92 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-muted);
+  font-size: 12px;
+  padding: 5px 10px;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.backBtn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.progressWrap {
+  padding: 8px 20px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.progressLabel {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+  letter-spacing: 0.5px;
+}
+
+.progressTrack {
+  background: var(--surface2);
+  border-radius: 4px;
+  height: 4px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 4px;
+  border-radius: 4px;
+  background: var(--accent2);
+  transition: transform 0.4s ease;
+  width: 100%;
+}
+
+.currentDrop {
+  padding: 6px 20px;
+  background: var(--surface);
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 600;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  min-height: 30px;
+}
+
+.canvasWrap {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.canvas {
+  display: block;
+  width: 100%;
+}

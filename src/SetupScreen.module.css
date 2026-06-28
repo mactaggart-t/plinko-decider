@@ -1,0 +1,235 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 24px;
+  gap: 20px;
+  max-width: 720px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.header {
+  text-align: center;
+  padding-top: 8px;
+  position: relative;
+}
+
+.themeToggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-muted);
+  padding: 6px 8px;
+  display: flex;
+  align-items: center;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.themeToggle:hover {
+  border-color: var(--accent2);
+  color: var(--accent2);
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: var(--accent);
+}
+
+.header p {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 520px) {
+  .twoCol {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.panelTitle {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.tagInputRow {
+  display: flex;
+  gap: 8px;
+}
+
+.tagInputRow input {
+  flex: 1;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.tagInputRow input:focus {
+  border-color: var(--border-focus);
+}
+
+.tagInputRow input::placeholder {
+  color: var(--text-muted);
+}
+
+.addBtn {
+  background: var(--accent2);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: opacity 0.15s;
+}
+
+.addBtn:hover {
+  opacity: 0.85;
+}
+
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-height: 32px;
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 10px 4px 12px;
+  font-size: 12px;
+  color: var(--text);
+}
+
+.tagRemove {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  transition: color 0.15s;
+}
+
+.tagRemove:hover {
+  color: #ff6b6b;
+}
+
+.countBadge {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.speedRow {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.speedPicker {
+  display: flex;
+  gap: 10px;
+}
+
+.speedBtn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 8px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.speedBtn:hover {
+  border-color: var(--accent2);
+}
+
+.speedBtnActive {
+  border-color: var(--accent2);
+  background: var(--surface2);
+}
+
+.speedLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.speedDesc {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.validationMsg {
+  text-align: center;
+  font-size: 12px;
+  color: #ffa94d;
+  min-height: 16px;
+}
+
+.goBtn {
+  background: var(--accent);
+  color: var(--bg);
+  border: none;
+  border-radius: var(--radius);
+  padding: 14px 24px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  transition: transform 0.12s, opacity 0.15s;
+  align-self: center;
+  width: 100%;
+  max-width: 280px;
+}
+
+.goBtn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+.goBtn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
